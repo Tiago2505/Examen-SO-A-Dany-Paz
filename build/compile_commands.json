@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/workspaces/Examen-SO-A-Dany-Paz/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/examen_sistemas_operativos.dir/examen.cpp.o -c /workspaces/Examen-SO-A-Dany-Paz/examen.cpp",
+  "file": "/workspaces/Examen-SO-A-Dany-Paz/examen.cpp"
+},
+{
+  "directory": "/workspaces/Examen-SO-A-Dany-Paz/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/examen_sistemas_operativos.dir/main.cpp.o -c /workspaces/Examen-SO-A-Dany-Paz/main.cpp",
+  "file": "/workspaces/Examen-SO-A-Dany-Paz/main.cpp"
+}
+]

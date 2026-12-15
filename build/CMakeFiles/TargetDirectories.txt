@@ -1,0 +1,3 @@
+/workspaces/Examen-SO-A-Dany-Paz/build/CMakeFiles/examen_sistemas_operativos.dir
+/workspaces/Examen-SO-A-Dany-Paz/build/CMakeFiles/edit_cache.dir
+/workspaces/Examen-SO-A-Dany-Paz/build/CMakeFiles/rebuild_cache.dir
